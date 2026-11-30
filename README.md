@@ -1,25 +1,19 @@
 # Media, Tech & AI Executive Recruiter
 
-Recruiter-style career strategy for business-side roles across media, technology, ad-tech, and AI. The project applies structured judgment to positioning, resumes, LinkedIn, interviews, outreach, offers, and job-search decisions.
+Use the [copy-and-paste recruiter guide](RECRUITER-GUIDE.md) in your own ChatGPT chat to assess a role, practice an interview, or compare two offers.
 
-It is an applied example of **judgment infrastructure for human-led AI**: organize the evidence, pressure-test assumptions, identify trade-offs, and help the person decide what to do next.
-
-**Current plugin: private, version 0.67.1.** This public repository documents the project; it does not distribute the plugin or grant access to it.
-
-**Looking for the original recruiter?** Use the [copy-and-paste recruiter guide](RECRUITER-GUIDE.md) to assess role fit, practice an interview, or compare offers in your own ChatGPT chat.
+This case study applies human-led judgment to career decisions in sales, partnerships, and other business-side roles. The role-fit prompt asks three questions. What does the posting actually require? What are you inferring? What can you back up with your own experience?
 
 ## Product history and availability
 
 | Stage | History | Availability |
 | --- | --- | --- |
-| Original custom GPT | Launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | The [original GPT URL](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter) now shows a migration notice in the creator's signed-in session. Continued access for other users has not been independently verified. |
+| Original custom GPT | Launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
 | Current plugin | Media, Tech & AI Executive Recruiter, version **0.67.1**. This release improves mock interview follow-ups and recovery when a file is unreadable or missing. | **Private**, verified November 24, 2026. Former GPT users can use the [copy-and-paste guide](RECRUITER-GUIDE.md) in their own ChatGPT chats. |
 
-The original GPT page displayed “Keep using GPT” and a notice that it could be used until December 11 when checked on October 31. This is a dated observation from one authorized account, not a guarantee of continued or public access. The original URL is retained as a historical reference rather than an unconditional “Try now” link. The older screenshot below is also historical.
+On October 31, 2026, the creator saw a migration notice that offered continued use until December 11. That observation applies to the creator’s account.
 
 Custom GPT release labels such as v1.0, plugin versions such as 0.67.1, and the separate private implementation's 1.2.x version history are distinct version tracks. They do not establish that all implementations contain identical behavior or are synchronized.
-
-Preserving public access remains a goal. Public plugin submission is a separate step requiring its own eligibility check, submission preparation, review, and approval. GitHub publication does not make the plugin publicly usable. This documentation update does not modify product behavior, sharing settings, or plugin releases.
 
 ## Who it is for
 
@@ -102,7 +96,7 @@ This repository's current files exclude proprietary instruction text, packaged k
 
 The public architecture describes subject areas and design principles rather than publishing the implementation: evidence before persuasion, scope before title, role fit before prestige, calibrated uncertainty, and critique paired with a practical next move. Supporting explanations are in [knowledge architecture](knowledge-architecture.md) and [design principles](design-principles.md).
 
-This project is separate from the four core skills—The Briefing Room, Ground Truth, The Quorum, and Test Drive. It applies the same human-led judgment approach to commercial career decisions. [Explore the broader portfolio](https://github.com/glichtenthal).
+The [seven independent skills](https://glichtenthal.github.io/agent-skills/) cover thinking and building with AI. This case study shows how the same approach applies to a career decision.
 
 ## Repository contents
 
