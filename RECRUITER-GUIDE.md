@@ -2,7 +2,7 @@
 
 **Media, Tech & AI Career Coach** · *Your career strategy partner*
 
-Eight free prompts for career decisions in media, technology and AI. Pick the question closest to what you need today. Each prompt works on its own in a regular ChatGPT conversation, including for former users of the Media, Tech & AI Executive Recruiter GPT. The Career Coach plugin remains private.
+Eight free prompts for career decisions in media, technology and AI. Pick the question closest to what you need today. Each prompt works on its own in a regular ChatGPT conversation, including for former users of the Media, Tech & AI Executive Recruiter GPT. You can also [install Media, Tech & AI Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) for guided coaching.
 
 | I want to… | Start here |
 | --- | --- |

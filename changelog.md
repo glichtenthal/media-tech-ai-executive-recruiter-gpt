@@ -1,11 +1,12 @@
 # Changelog
 
-Version labels belong to distinct tracks: historical custom GPT releases, the current private plugin, and this public documentation. They do not imply synchronized implementations.
+Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT plugin, and this public documentation. They do not imply synchronized implementations.
 
 ## Media, Tech & AI Career Coach — December 16, 2026
 
 - Updated the project name, guide and feedback pages. The original public GPT was called Media, Tech & AI Executive Recruiter.
-- Documented private version 0.71.0 and its [testing results](testing.md). The streamlined plugin remains an unpublished draft.
+- Published [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) 0.71.0 on ChatGPT. The full proprietary edition remains private. See the [testing results](testing.md).
+- Expanded the [Career Coaching Toolkit](RECRUITER-GUIDE.md) to eight standalone prompts.
 
 ## Private plugin — 0.67.1 (November 24, 2026)
 
@@ -15,7 +16,7 @@ Version labels belong to distinct tracks: historical custom GPT releases, the cu
 
 ## Documentation update — October 31, 2026
 
-- Documented the original public GPT and current private plugin separately, with dated availability observations.
+- Documented the original public GPT and then-private plugin separately, with dated availability observations.
 - Added the verified GPT-6.1 Sol instruction-package comparison: 40 controlled Codex runs, 20/20 checks passed for each version, and explicit evaluation limits.
 - Added sanitized per-run metrics and fictional examples; kept raw evidence archives and product implementation private.
 - Removed the historical verbatim instruction file from the current public files and updated its references. Earlier Git history was not rewritten.

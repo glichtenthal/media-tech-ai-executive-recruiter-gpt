@@ -4,7 +4,7 @@ See the [project README](README.md) for the complete product history, current av
 
 ## Product and access boundaries
 
-Media, Tech & AI Executive Recruiter began as a public custom GPT. Media, Tech & AI Career Coach is the current private plugin, version 0.71.0. The public repository documents the work; it does not grant plugin access. Access for former GPT users is not automatic. The original GPT's dated migration notice does not establish availability for every account.
+Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) 0.71.0, is available on ChatGPT. Former GPT users need to install the plugin separately.
 
 This independent project is not an official OpenAI product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
 
@@ -30,4 +30,4 @@ The previously published v1.0 instruction snapshot has been removed from the cur
 
 A draft does not authorize sending a message, submitting an application, changing a public profile, contacting references, or accepting an offer. Users retain control over those actions.
 
-Preserving public access is a goal. Public plugin submission requires a separate eligibility and requirements review, preparation, and approval. This repository update does not publish a plugin release, change sharing, or modify product behavior.
+The [Career Coaching Toolkit](RECRUITER-GUIDE.md) offers eight standalone prompts for anyone who prefers to use a regular ChatGPT conversation.
