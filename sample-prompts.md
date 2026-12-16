@@ -1,6 +1,6 @@
 # Sample Prompts
 
-Public design summary and examples for the original GPT and current plugin. See [product history and availability](README.md#product-history-and-availability); the plugin is private at version 0.67.1. This document does not distribute its implementation. Example situations are fictional or templates; use only information you are authorized to share.
+This page covers the original GPT and Media, Tech & AI Career Coach, the private 0.71.0 plugin. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation. Example situations are fictional or templates; use only information you are authorized to share.
 
 Use these prompts as starting points. Replace bracketed text with your own role, company, or context.
 
