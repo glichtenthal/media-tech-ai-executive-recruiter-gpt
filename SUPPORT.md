@@ -1,6 +1,6 @@
 # Feedback & Help
 
-Media & Tech Exec Recruiter is a free, independent project. Use the form to report a problem, suggest an improvement, ask for help using the plugin, or make a privacy request.
+Media, Tech & AI Career Coach is a free, independent project. Use the form to report a problem, suggest an improvement, ask for help using the plugin, or make a privacy request.
 
 [Open the Feedback & Help form](https://tally.so/r/9N75ZQ)
 
