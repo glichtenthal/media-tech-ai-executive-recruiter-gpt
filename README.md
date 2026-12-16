@@ -4,7 +4,9 @@
 
 Bring the perspective of an executive coach and seasoned recruiter to every stage of your career. Explore your next move, describe the impact of your work and decide whether a role meets your needs.
 
-**[Try the copy-and-paste guide](RECRUITER-GUIDE.md)** in your own ChatGPT chat to assess a role, practice an interview or compare two offers. The plugin is still private.
+**[Open the Career Coaching Toolkit](RECRUITER-GUIDE.md)**
+
+Eight free prompts for ChatGPT, from deciding whether to apply to planning your first 90 days. Start with a role, a resume bullet or an interview you want to practice. No plugin installation required.
 
 [Feedback & help](SUPPORT.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
 
@@ -15,7 +17,7 @@ This case study applies human-led judgment to career decisions in sales, partner
 | Stage | History | Availability |
 | --- | --- | --- |
 | Original custom GPT | Media, Tech & AI Executive Recruiter launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
-| Current plugin | Media, Tech & AI Career Coach, version **0.71.0**. Career coaching for role selection, resumes, interviews, leadership and transitions. | Private. The streamlined edition is an unpublished draft. The public guide requires no plugin installation. |
+| Current plugin | Media, Tech & AI Career Coach, version **0.71.0**. Career coaching for role selection, resumes, interviews, leadership and transitions. | Private. The streamlined edition is an unpublished draft. The Career Coaching Toolkit is publicly available. |
 
 On October 31, 2026, the creator saw a migration notice that offered continued use until December 11. That observation applies to the creator’s account.
 
