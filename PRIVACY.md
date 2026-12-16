@@ -1,6 +1,6 @@
-# Privacy policy for Media & Tech Exec Recruiter
+# Privacy policy for Media, Tech & AI Career Coach
 
-Gregory Lichtenthal publishes Media & Tech Exec Recruiter. This policy takes effect when it is published for the plugin.
+Gregory Lichtenthal publishes Media, Tech & AI Career Coach. This policy takes effect when it is published for the plugin.
 
 ## Using the plugin
 
