@@ -1,6 +1,12 @@
-# Media, Tech & AI Executive Recruiter
+# Media, Tech & AI Career Coach
 
-Use the [copy-and-paste recruiter guide](RECRUITER-GUIDE.md) in your own ChatGPT chat to assess a role, practice an interview, or compare two offers.
+*Your career strategy partner*
+
+Bring the perspective of an executive coach and seasoned recruiter to every stage of your career. Explore your next move, describe the impact of your work and decide whether a role meets your needs.
+
+**[Try the copy-and-paste guide](RECRUITER-GUIDE.md)** in your own ChatGPT chat to assess a role, practice an interview or compare two offers. The plugin is still private.
+
+[Feedback & help](SUPPORT.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
 
 This case study applies human-led judgment to career decisions in sales, partnerships, and other business-side roles. The role-fit prompt asks three questions. What does the posting actually require? What are you inferring? What can you back up with your own experience?
 
@@ -8,12 +14,12 @@ This case study applies human-led judgment to career decisions in sales, partner
 
 | Stage | History | Availability |
 | --- | --- | --- |
-| Original custom GPT | Launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
-| Current plugin | Media, Tech & AI Executive Recruiter, version **0.67.1**. This release improves mock interview follow-ups and recovery when a file is unreadable or missing. | **Private**, verified November 24, 2026. Former GPT users can use the [copy-and-paste guide](RECRUITER-GUIDE.md) in their own ChatGPT chats. |
+| Original custom GPT | Media, Tech & AI Executive Recruiter launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
+| Current plugin | Media, Tech & AI Career Coach, version **0.71.0**. Career coaching for role selection, resumes, interviews, leadership and transitions. | Private. The streamlined edition is an unpublished draft. The public guide requires no plugin installation. |
 
 On October 31, 2026, the creator saw a migration notice that offered continued use until December 11. That observation applies to the creator’s account.
 
-Custom GPT release labels such as v1.0, plugin versions such as 0.67.1, and the separate private implementation's 1.2.x version history are distinct version tracks. They do not establish that all implementations contain identical behavior or are synchronized.
+Custom GPT release labels such as v1.0, plugin versions such as 0.71.0, and the separate private implementation's 1.2.x version history are distinct version tracks. They do not establish that all implementations contain identical behavior or are synchronized.
 
 ## Who it is for
 
@@ -48,6 +54,10 @@ All facts and amounts below are fictional. They are not personal career material
 See [fictional example outputs](example-outputs.md), [sample prompts](sample-prompts.md), and [use cases](use-cases.md).
 
 ## Verified testing results
+
+### Career Coach 0.71.0
+
+Both editions completed 165 fictional scenarios each in Codex. Private ChatGPT checks covered seven turns per edition. See the [testing summary](testing.md) for the results, exceptions and limits.
 
 ### Live ChatGPT retests of 0.67.1
 
