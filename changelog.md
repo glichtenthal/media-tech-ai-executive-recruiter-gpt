@@ -2,6 +2,11 @@
 
 Version labels belong to distinct tracks: historical custom GPT releases, the current private plugin, and this public documentation. They do not imply synchronized implementations.
 
+## Media, Tech & AI Career Coach — December 16, 2026
+
+- Updated the project name, guide and feedback pages. The original public GPT was called Media, Tech & AI Executive Recruiter.
+- Documented private version 0.71.0 and its [testing results](testing.md). The streamlined plugin remains an unpublished draft.
+
 ## Private plugin — 0.67.1 (November 24, 2026)
 
 - Mock interviews now ground follow-up questions in the candidate’s answer. In ChatGPT, the plugin responded to a vague answer with one question about the candidate’s own contribution to a demo they mentioned.
