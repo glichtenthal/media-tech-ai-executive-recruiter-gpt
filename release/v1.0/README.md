@@ -2,7 +2,7 @@
 
 The existing release record dates the original public custom GPT release to **July 21, 2026**, with access then described as “Anyone with the link.” This is a historical record, not proof of current public access.
 
-The current product discussed in the [project README](../../README.md) is a **private plugin, version 0.67.1**. GPT and plugin version tracks are distinct. Former GPT users do not automatically have access to the plugin.
+Today, you can install [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) (version 0.71.0) in ChatGPT or use the [Career Coaching Toolkit](../../RECRUITER-GUIDE.md) without installation. This v1.0 record covers the original GPT only.
 
 This directory preserves a high-level record of the original GPT's subject areas and historical validation:
 

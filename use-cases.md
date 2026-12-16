@@ -1,6 +1,6 @@
 # Use Cases
 
-This page covers the original GPT and Media, Tech & AI Career Coach, the private 0.71.0 plugin. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation. Example situations are fictional or templates; use only information you are authorized to share.
+This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), version 0.71.0 on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation. Example situations are fictional or templates; use only information you are authorized to share.
 
 ## 1. Candidate positioning
 

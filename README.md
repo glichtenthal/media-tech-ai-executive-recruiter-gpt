@@ -4,6 +4,10 @@
 
 Bring the perspective of an executive coach and seasoned recruiter to every stage of your career. Explore your next move, describe the impact of your work and decide whether a role meets your needs.
 
+**[Install Media, Tech & AI Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)**
+
+Sign in and select **Install plugin**. Start with **Evaluate my fit**, **Uncover my impact** or **Practice an interview**. The plugin is free.
+
 **[Open the Career Coaching Toolkit](RECRUITER-GUIDE.md)**
 
 Eight free prompts for ChatGPT, from deciding whether to apply to planning your first 90 days. Start with a role, a resume bullet or an interview you want to practice. No plugin installation required.
@@ -17,9 +21,9 @@ This case study applies human-led judgment to career decisions in sales, partner
 | Stage | History | Availability |
 | --- | --- | --- |
 | Original custom GPT | Media, Tech & AI Executive Recruiter launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
-| Current plugin | Media, Tech & AI Career Coach, version **0.71.0**. Career coaching for role selection, resumes, interviews, leadership and transitions. | Private. The streamlined edition is an unpublished draft. The Career Coaching Toolkit is publicly available. |
+| Current plugin | Media, Tech & AI Career Coach **0.71.0** | [Published on ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d). Former GPT users can install it separately. |
 
-On October 31, 2026, the creator saw a migration notice that offered continued use until December 11. That observation applies to the creator’s account.
+The original GPT and the plugin have separate listings. The toolkit works in a regular ChatGPT conversation.
 
 Custom GPT release labels such as v1.0, plugin versions such as 0.71.0, and the separate private implementation's 1.2.x version history are distinct version tracks. They do not establish that all implementations contain identical behavior or are synchronized.
 
@@ -124,6 +128,6 @@ The [seven independent skills](https://glichtenthal.github.io/agent-skills/) cov
 
 ## Historical preview
 
-![Historical July 2026 custom GPT landing page; not the current private plugin](assets/screenshots/gpt-landing-page.png)
+![Historical July 2026 custom GPT landing page](assets/screenshots/gpt-landing-page.png)
 
 This image records the original custom GPT. It does not establish current availability, model selection, or access to the plugin.
