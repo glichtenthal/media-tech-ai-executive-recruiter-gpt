@@ -1,65 +1,143 @@
-# Media, Tech & AI Career Coach — Copy-and-paste guide
+# Career Coaching Toolkit
 
-*Your career strategy partner*
+**Media, Tech & AI Career Coach** · *Your career strategy partner*
 
-The Media, Tech & AI Executive Recruiter started as a public custom GPT. While the replacement plugin is private, these starter prompts let you do three of the same kinds of career work in an ordinary ChatGPT conversation. They’re built for sales, partnerships, and go-to-market roles across media, tech, ad tech, and AI.
+Eight free prompts for career decisions in media, technology and AI. Pick the question closest to what you need today. Each prompt works on its own in a regular ChatGPT conversation, including for former users of the Media, Tech & AI Executive Recruiter GPT. The Career Coach plugin remains private.
 
-Open a new chat, copy the prompt for the task you want, and replace the bracketed parts. Start with a short, redacted excerpt. Remove contact details and keep confidential client, employer, and candidate information out of the chat. For compensation, rounded or fictional figures can be enough to explore the tradeoffs.
+| I want to… | Start here |
+| --- | --- |
+| Decide whether a job is worth pursuing | [Assess role fit](#assess-role-fit) |
+| Turn a responsibility into a credible accomplishment | [Show impact on my resume](#show-impact-on-my-resume) |
+| Explain what I led or built from scratch | [Tell a leadership story](#tell-a-leadership-story) |
+| Move into a different industry or type of role | [Plan a career transition](#plan-a-career-transition) |
+| Rehearse a difficult conversation with an interviewer | [Practice an interview](#practice-an-interview) |
+| Find out what working there would really be like | [Evaluate an employer](#evaluate-an-employer) |
+| Understand the tradeoffs between two offers | [Compare offers](#compare-offers) |
+| Get started in a new role | [Plan my first 90 days](#plan-my-first-90-days) |
 
-## 1. Get a recruiter’s read on a role
+Open a [new ChatGPT conversation](https://chatgpt.com/), paste one prompt and replace the brackets. A few sentences are enough. Remove names, contact details and confidential client or employer information. Use rounded or fictional pay figures. Check any suggested claims before sharing them.
 
-Copy this when deciding whether to apply or what experience to lead with.
-
-```text
-Help me decide whether to pursue this role and how to describe my fit.
-
-Job description: [Paste the relevant requirements.]
-My background: [Add three to six bullets covering your scope, results,
-and what you personally owned.]
-
-Start with a two-sentence recruiter read. Identify my strongest evidence,
-the biggest gap, and one practical next step. Separate requirements
-stated in the posting from your inferences. Point out where my evidence
-is unclear, including team results I can't claim as my own. Suggest a
-positioning sentence that uses only facts I've supplied.
-```
-
-## 2. Practice a real interview
-
-Copy this when you want an interviewer to ask follow-ups as you answer.
+## Assess role fit
 
 ```text
-Run a mock interview for this role: [Paste the role and interview stage.]
-My relevant background: [Add a few facts about your experience.]
+Help me decide whether to pursue this role.
 
-Ask one question at a time and wait for my answer. After each answer,
-briefly tell me which part was convincing and what evidence is missing.
-If I am vague, ask one follow-up based on an example I actually mentioned.
-Help me make the answer more specific without adding accomplishments or
-experience. For an AI role, distinguish personal use, a demo or pilot,
-and a deployment I actually helped deliver.
+Job requirements — [Relevant excerpt]
+My experience — [Three facts about my work and results]
+What matters to me — [Priorities and constraints]
+
+Give me a two-sentence recruiter’s read. Separate stated requirements
+from assumptions. Show my strongest evidence, the biggest gap and one
+thing about the role that might conflict with my priorities. If a
+missing fact could change your recommendation, ask me about it.
+End with one practical next step.
 ```
 
-## 3. Compare two offers
+## Show impact on my resume
 
-Copy this when the headline compensation numbers are hard to compare.
+If your bullet says “Managed agency relationships,” start there. You can work out what changed together.
 
 ```text
-Help me compare these two offers using the terms I know.
+Help me strengthen this resume bullet for [target role].
+Current bullet — [Paste one line]
 
-Offer A: [Base, target bonus or commission, guarantees, sign-on, and
-equity terms if available.]
-Offer B: [Same fields.]
-My priorities: [For example: predictable pay, work scope, or upside.]
+Before rewriting, ask one question at a time about the problem,
+what I personally did and what changed. Ask how I know. If I lack
+a revenue figure, explore other evidence, such as a decision made,
+a process adopted or a delay resolved. Separate my contribution
+from the team's result. Don’t invent numbers or imply I caused
+an outcome I can’t substantiate.
 
-Show guaranteed cash, variable pay, one-time payments, and equity
-separately. Show the math and label any assumptions. If the payout rules
-are missing, mark actual commission as unknown and make any linear
-payout example explicitly hypothetical. Leave equity unvalued if the
-terms are insufficient. Finish with the three questions most likely to
-change my decision.
+Then write one concise bullet and flag any claim I should verify.
 ```
 
-Use the result to decide what to verify or ask next. Review any draft before sharing it, and check current openings on the employer’s own careers site.
+## Tell a leadership story
 
-For project history, availability, or feedback, see the [recruiter project on GitHub](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt) and its [Feedback & Help page](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/main/SUPPORT.md).
+```text
+Help me explain how I led [team, project or new initiative].
+Here is where we started — [What already existed]
+Here is what happened — [Decisions, actions and results]
+
+Ask what I owned, who reported to me, if anyone, and whose support
+I needed. If I built something from scratch, ask what I tested first,
+what changed after feedback and whether anyone kept using it.
+Distinguish starting the work from growing an existing effort.
+
+Help me tell a 60-second story in my own words. Then ask the hardest
+follow-up a hiring manager might ask about my contribution.
+```
+
+## Plan a career transition
+
+```text
+I’m moving from [current work] toward [target role].
+I have experience with [two examples]. My constraints are [details].
+
+Map two transferable strengths to specific demands of the new job.
+Identify one difference that could trip me up. For example, how
+might selling campaigns differ from selling annual software contracts?
+Use a comparison relevant to my move. Tell me what experience I
+still need to demonstrate and suggest a low-cost way to test the
+fit this week. Draft a short explanation of my move without implying
+I’ve already done the target job.
+```
+
+## Practice an interview
+
+```text
+Interview me for [role and interview stage].
+My background — [A few relevant facts]
+I’m most concerned about [topic]. I’d like [gentle or direct] feedback.
+
+Ask one realistic question and wait. After each answer, tell me
+what was convincing and where you still have doubts. If I’m vague,
+ask one follow-up grounded in what I said. If I get stuck, give me
+a starting point and let me try again before offering a sample answer.
+For AI work, distinguish personal use, a pilot and a live deployment.
+After three answers, name one improvement and one thing to practice.
+```
+
+## Evaluate an employer
+
+```text
+I’m considering [role]. The hiring team told me [claim about the
+team, targets, leadership or culture]. I care most about [priority].
+
+Help me check that claim. Write one question each for the recruiter,
+manager and a future peer. Ask for a recent example without sounding
+accusatory. Explain what a specific answer would tell me and what
+would still be unclear. If their answers differ, suggest a neutral
+follow-up. Don’t assume anything about the company beyond my notes.
+```
+
+## Compare offers
+
+```text
+Help me compare two offers using the terms I know.
+Offer A — [Base, incentive, guarantees, sign-on and equity terms]
+Offer B — [Same fields]
+My priorities — [Income stability, scope, flexibility or growth]
+
+Separate guaranteed cash, variable pay, one-time payments and equity.
+Compare the first year with a typical later year. Show your math and
+label assumptions. If payout rules are missing, leave actual commission
+unknown and label any linear payout example hypothetical. Leave equity
+unvalued if the terms are insufficient. Show how my priorities affect
+the choice and give me three questions that could change my decision.
+```
+
+## Plan my first 90 days
+
+```text
+I’m starting as [role]. My manager expects [outcome].
+What I know about the team and resources — [Details or unknowns]
+
+Build a practical 30/60/90-day plan. For each phase, give me one
+priority, one person to learn from, one deliverable and one way to
+tell if it helped. Separate actions I can take myself from decisions
+that need approval. Don’t assume I manage anyone. Flag one commitment
+I should avoid making before I understand the baseline. End with a
+question to ask my manager in our first meeting.
+```
+
+[Project and availability](README.md) · [Feedback & Help](SUPPORT.md) · [Privacy](PRIVACY.md)
