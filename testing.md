@@ -1,5 +1,16 @@
 # Verified Testing Summary
 
+## Media, Tech & AI Career Coach 0.71.0
+
+The full and streamlined editions each completed 165 fictional scenarios in Codex, including 23 multi-turn conversations. Each produced 203 responses. These are completion counts. The checks below measure specific aspects of the responses.
+
+| Check | Full | Streamlined |
+| --- | ---: | ---: |
+| Word limits | 116/117 | 116/117 |
+| Question counts | 130/131 | 129/131 |
+
+The word counter counted a standalone bullet marker in both editions. The question checks counted punctuation, including a question inside an example. In separate private ChatGPT conversations, each edition answered seven turns covering fit, interview practice, leadership, career transitions, resume feedback and attribution. These checks do not establish improved hiring outcomes or guarantee consistent behavior.
+
 ## November 24, 2026: live ChatGPT retests of private plugin 0.67.1
 
 On **November 24, 2026**, both targeted retests passed in ChatGPT with the installed private plugin and fictional inputs:
