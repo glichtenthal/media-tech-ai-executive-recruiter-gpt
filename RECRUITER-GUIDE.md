@@ -1,4 +1,6 @@
-# Use the recruiter in your own ChatGPT chat
+# Media, Tech & AI Career Coach — Copy-and-paste guide
+
+*Your career strategy partner*
 
 The Media, Tech & AI Executive Recruiter started as a public custom GPT. While the replacement plugin is private, these starter prompts let you do three of the same kinds of career work in an ordinary ChatGPT conversation. They’re built for sales, partnerships, and go-to-market roles across media, tech, ad tech, and AI.
 
