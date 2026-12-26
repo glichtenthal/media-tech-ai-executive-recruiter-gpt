@@ -6,7 +6,7 @@ Bring the perspective of an executive coach and seasoned recruiter to every stag
 
 **[Install Media, Tech & AI Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)**
 
-Sign in and select **Install plugin**. Start with **Evaluate my fit**, **Uncover my impact** or **Practice an interview**. The plugin is free.
+**Version 0.74.7** · Free on ChatGPT. Sign in to install the plugin. If you already have it, select **Try in chat**. Start with **Evaluate my fit**, **Uncover my impact** or **Practice an interview**.
 
 **[Open the Career Coaching Toolkit](RECRUITER-GUIDE.md)**
 
@@ -14,22 +14,28 @@ Eight free prompts for ChatGPT, from deciding whether to apply to planning your 
 
 [Feedback & help](SUPPORT.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md)
 
-This case study applies human-led judgment to career decisions in sales, partnerships, and other business-side roles. The role-fit prompt asks three questions. What does the posting actually require? What are you inferring? What can you back up with your own experience?
+A useful place to start is a role that looks like a stretch. What does the posting actually require? What are you inferring? What can you back up with your own experience?
 
 ## Product history and availability
 
 | Stage | History | Availability |
 | --- | --- | --- |
 | Original custom GPT | Media, Tech & AI Executive Recruiter launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
-| Current plugin | Media, Tech & AI Career Coach **0.71.0** | [Published on ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d). Former GPT users can install it separately. |
+| Current plugin | Media, Tech & AI Career Coach **0.74.7** | [Published on ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d). Former GPT users can install it separately. |
 
 The original GPT and the plugin have separate listings. The toolkit works in a regular ChatGPT conversation.
 
-Custom GPT release labels such as v1.0, plugin versions such as 0.71.0, and the separate private implementation's 1.2.x version history are distinct version tracks. They do not establish that all implementations contain identical behavior or are synchronized.
+The original GPT, the ChatGPT plugin and the separate API implementation each have their own version history.
+
+## What changed in 0.74.7
+
+Released December 26, 2026. This update helps you describe the work you personally did and decide whether your experience matches a job’s requirements.
+
+For example, suppose you trained six sellers who reported to someone else. The coach can help you describe that leadership on your resume and check whether a role welcomes first-time managers or requires previous experience managing direct reports. It also pays closer attention to your stated career goals and requested answer length.
 
 ## Who it is for
 
-Candidates pursuing enterprise sales, strategic accounts, partnerships, business development, GTM, revenue, growth, and commercial leadership roles. It is especially relevant when a candidate needs to make scope, ownership, results, and role fit clearer across media, platforms, ad-tech, software, and AI.
+The coach is for individual contributors, managers, directors and executives exploring roles in media, technology and AI. You can use it to talk through your experience in advertising sales, enterprise software, partnerships, marketing, product, design, engineering or finance.
 
 ## Capabilities
 
@@ -60,6 +66,12 @@ All facts and amounts below are fictional. They are not personal career material
 See [fictional example outputs](example-outputs.md), [sample prompts](sample-prompts.md), and [use cases](use-cases.md).
 
 ## Verified testing results
+
+### Career Coach 0.74.7 compared with 0.74.6
+
+In Codex, both versions answered the same 398 fictional scenarios. The same model generated and rated the answers. It scored each pair twice, with version labels hidden and the order reversed on the second pass. Both rounds gave equal scores in 336 cases, favored 0.74.7 in 24 and favored 0.74.6 in 11. The remaining 27 had mixed results.
+
+Separately, eight private ChatGPT conversations produced 22 replies using the same coaching instructions shipped in 0.74.7. The tester selected the skill explicitly. These checks did not measure automatic activation or hiring outcomes. The coach can still infer details a candidate never gave or exceed a word limit.
 
 ### Career Coach 0.71.0
 
@@ -92,7 +104,7 @@ The newer version provided a more explicit AI-evaluation checklist and used 6.15
 
 These were Codex tests of the instruction packages, **not a complete ChatGPT plugin integration benchmark**, a comparison against an older model, or evidence of better hiring outcomes. Review was manual and the reviewer knew the version. Two repetitions per case do not establish statistical reliability. The prompts were synthetic and often explicit about desired constraints. No tool calls occurred in the scored responses.
 
-The [testing summary](testing.md) and [sanitized per-run metrics](testing/gpt61-comparison-results.csv) provide the public evidence. Raw logs, source snapshots, proprietary instructions, and packaged reference files are excluded. Historical custom-GPT validation is kept separately under [release/v1.0](release/v1.0/README.md); it was not rerun or independently re-scored for this update.
+The [historical testing summary](testing.md) and [sanitized per-run metrics](testing/gpt61-comparison-results.csv) document the earlier evaluations. Raw logs, source snapshots, proprietary instructions, and packaged reference files are excluded. Historical custom-GPT validation is kept separately under [release/v1.0](release/v1.0/README.md); it was not rerun or independently re-scored for this update.
 
 ## Limitations and privacy
 
