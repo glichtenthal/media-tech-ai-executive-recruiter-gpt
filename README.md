@@ -6,7 +6,13 @@ Bring the perspective of an executive coach and seasoned recruiter to every stag
 
 **[Install Media, Tech & AI Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)**
 
-**Version 0.74.7** · Free on ChatGPT. Sign in to install the plugin. If you already have it, select **Try in chat**. Start with **Evaluate my fit**, **Uncover my impact** or **Practice an interview**.
+**Version 0.74.8** · Free on ChatGPT. Sign in to install the plugin. If you already have it, select **Try in chat**.
+
+Start with one of the three questions on the listing, or ask your own.
+
+- **Role fit** · “If you were recruiting for this role, what would stand out about my experience and where would you have concerns?”
+- **Resume feedback** · “I'm having a hard time putting the impact of my work into words. Can you help me figure out what I'm overlooking?”
+- **Interview practice** · “Can you interview me like a hiring manager would? Push me a little and tell me where I could improve.”
 
 **[Open the Career Coaching Toolkit](RECRUITER-GUIDE.md)**
 
@@ -21,13 +27,21 @@ A useful place to start is a role that looks like a stretch. What does the posti
 | Stage | History | Availability |
 | --- | --- | --- |
 | Original custom GPT | Media, Tech & AI Executive Recruiter launched publicly for others to use. The historical v1.0 release record is dated July 21, 2026. | [Historical GPT page](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter). Current access for other users is unverified. |
-| Current plugin | Media, Tech & AI Career Coach **0.74.7** | [Published on ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d). Former GPT users can install it separately. |
+| Current plugin | Media, Tech & AI Career Coach **0.74.8** | [Published on ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d). Former GPT users can install it separately. |
 
 The original GPT and the plugin have separate listings. The toolkit works in a regular ChatGPT conversation.
 
 The original GPT, the ChatGPT plugin and the separate API implementation each have their own version history.
 
-## What changed in 0.74.7
+## What changed in 0.74.8
+
+Released December 29, 2026. You can start with a rough resume bullet or a question about a role. The coach is designed to ask one question at a time and work from the experience you share in that conversation.
+
+For example, if you say “I helped launch a new product,” the coach might ask which decision you made. That detail can help you describe your contribution, explain it in an interview and identify what a reference could confirm.
+
+When comparing offers, the coach checks whether a pay difference comes from base salary, guaranteed bonuses or projected earnings. A one-time bonus can change which offer pays more in year one, even when the other role has a higher base salary.
+
+### What changed in 0.74.7
 
 Released December 26, 2026. This update helps you describe the work you personally did and decide whether your experience matches a job’s requirements.
 
@@ -66,6 +80,12 @@ All facts and amounts below are fictional. They are not personal career material
 See [fictional example outputs](example-outputs.md), [sample prompts](sample-prompts.md), and [use cases](use-cases.md).
 
 ## Verified testing results
+
+### Career Coach 0.74.8 compared with 0.74.7
+
+In Codex, both versions answered the same 398 fictional scenarios, including 84 multi-turn conversations. The same model generated and graded the answers. It graded each pair twice with version labels hidden and the order reversed. Both versions scored “usable” or better on both passes in 396 of 398 scenarios. The results do not establish that either version is better.
+
+In a separate private ChatGPT check, the tester explicitly selected the skill for 10 fictional conversations. All six focused offer comparisons distinguished the pay components correctly. These checks did not measure automatic activation or hiring outcomes. The coach can still make assumptions, so check its wording and calculations against your own records.
 
 ### Career Coach 0.74.7 compared with 0.74.6
 
