@@ -1,17 +1,39 @@
 # Sample Prompts
 
-This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), version 0.71.0 on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation. Example situations are fictional or templates; use only information you are authorized to share.
+Start with a question you’d ask a recruiter or coach. Use these prompts with [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) on ChatGPT. Replace the brackets with your own details and remove names, contact information and confidential material.
 
-Use these prompts as starting points. Replace bracketed text with your own role, company, or context.
+The [Career Coaching Toolkit](RECRUITER-GUIDE.md) includes eight prompts you can use in a regular ChatGPT conversation without installing the plugin.
 
-## First session
+[Browse 10 use cases](use-cases.md) · [Current version and product history](README.md#product-history-and-availability)
+
+## Three ways to start
+
+**Assess a role**
+
+```text
+If you were recruiting for this role, what would stand out about my experience and where would you have concerns?
+```
+
+**Find the impact behind a resume bullet**
+
+```text
+I'm having a hard time putting the impact of my work into words. Can you help me figure out what I'm overlooking?
+```
+
+**Practice an interview**
+
+```text
+Can you interview me like a hiring manager would? Push me a little and tell me where I could improve.
+```
+
+## Choosing a direction
 
 ```text
 I’m considering a job search but I’m not sure what role to target. Where should we start?
 ```
 
 ```text
-I have [years] in [field] and want to target [role]. Separate what you know from potential bridges, then tell me what proof you still need before writing my positioning.
+I have [years] in [field] and want to target [role]. Which parts of my experience transfer, and what would you need to know before recommending me?
 ```
 
 ## Positioning
@@ -27,6 +49,10 @@ Act like a recruiter reviewing my background for a [role title] role at [company
 ## Resume review
 
 ```text
+My resume says “Helped launch a new ad format.” I wrote the training guide. Six clients tried the format, but I don’t know why. Ask me one question at a time to uncover what I can take credit for.
+```
+
+```text
 Review this resume for a [target role]. Focus on whether the bullets make me sound commercially relevant, senior enough, and specific enough for the role. Flag anything that sounds generic or inflated.
 ```
 
@@ -39,13 +65,13 @@ Review the top third of my resume like a recruiter. Does it make my target role 
 ```
 
 ```text
-Which resume version should I submit for this role: my IC-focused version, manager-focused version, or startup-builder version?
+I have three versions of my resume for individual contributor, management and startup roles. Which one fits this posting best, and why?
 ```
 
 ## Job description deconstruction
 
 ```text
-Analyze this job description and tell me what the company is really screening for. Separate the explicit requirements from the hidden screens.
+What does the job posting explicitly require? Which expectations are you inferring, and how could I check them with the recruiter?
 ```
 
 ```text
@@ -69,6 +95,10 @@ Suggest a LinkedIn headline for someone targeting [role type] in [industry]. Giv
 ## Interview prep
 
 ```text
+I’m nervous about explaining a missed deadline in a product design manager interview. Ask me one question at a time and save feedback until the end.
+```
+
+```text
 Build an interview prep plan for a [role title] interview at [company]. Include likely questions, strongest proof points, weak spots, and questions I should ask them.
 ```
 
@@ -81,7 +111,7 @@ Help me answer “why this company, why this role, why now?” for a senior comm
 ```
 
 ```text
-Build three proof stories I should prepare for a hiring manager interview: one revenue win, one complex customer problem, and one cross-functional leadership example.
+Help me choose three real examples for my interview. I want to cover a revenue win, a tough customer problem and a time I led across teams. Ask what I personally decided in each case.
 ```
 
 ## AI commercial roles
@@ -123,7 +153,7 @@ Help me prepare a compensation negotiation strategy for this offer. Keep it cred
 ```
 
 ```text
-Pressure-test this OTE. What quota, territory, ramp, and attainment questions should I ask before I trust it?
+How much of this offer is guaranteed, and how much depends on hitting quota? What should I ask about the territory, ramp period and how often the team hits target?
 ```
 
 ```text
@@ -131,7 +161,7 @@ I would be leaving unvested equity. Help me frame a make-whole ask without overp
 ```
 
 ```text
-I would leave $[amount] of equity over the next [period]. Underwrite whether I should request a make-whole, what information changes the value, and how to ask without inventing enthusiasm or a commitment to accept.
+I’d give up roughly $[amount] in unvested equity over [period]. What assumptions should I check, and how could I ask about a sign-on grant without committing to accept?
 ```
 
 ## Process signal reading
