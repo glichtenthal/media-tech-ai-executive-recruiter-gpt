@@ -196,3 +196,7 @@ Use the assistant to review case studies, GTM plans, and 30/60/90 plans before s
 - Commercial realism check
 - Missing assumptions
 - Suggested revisions
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

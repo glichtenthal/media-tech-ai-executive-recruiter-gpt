@@ -2,6 +2,17 @@
 
 Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT plugin, and this public documentation. They do not imply synchronized implementations.
 
+## What changed in 0.74.9
+
+Published December 29, 2026. The About section now links to the [public project](README.md) and describes the [eight-prompt Toolkit](RECRUITER-GUIDE.md). The three conversation starters, coaching skill, agent configuration and icon are unchanged from 0.74.8.
+
+The published ZIP, saved draft and original upload contained the same five files with matching contents. The two manifests changed only in version, listing description and release notes compared with 0.74.8. The [earlier behavioral results](testing.md) retain their original scope.
+
+## Documentation and permissions
+
+- Added a [personal-use license](LICENSE.md) and [reuse guide](INTELLECTUAL-PROPERTY.md) for the public materials.
+- Removed the earlier GPT instruction text from the public branch histories and the v1.0 tag. The historical test results remain intact. Earlier downloads and references outside those branches may persist.
+
 ## What changed in 0.74.8
 
 Released December 29, 2026. You can start with a rough resume bullet or a question about a role. The coach is designed to ask one question at a time and work from the experience you share in that conversation.
@@ -55,3 +66,7 @@ See [historical release record](release/v1.0/README.md).
 ## Historical repository scaffolding — v0.2 and v0.1
 
 - Added public positioning, use cases, sample prompts, design principles, knowledge architecture, privacy notes, profile integration, and the original GPT link.
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

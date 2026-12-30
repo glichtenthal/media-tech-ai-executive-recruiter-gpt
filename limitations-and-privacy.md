@@ -4,7 +4,7 @@ See the [project README](README.md) for the complete product history, current av
 
 ## Product and access boundaries
 
-Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) 0.71.0, is available on ChatGPT. Former GPT users need to install the plugin separately.
+Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately.
 
 This independent project is not an official OpenAI product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
 
@@ -24,10 +24,14 @@ Host products, account settings, and connected services determine data handling 
 
 Current public files include sanitized architecture, design principles, example prompts, fictional outputs, and reviewed metrics. They exclude proprietary instruction text, packaged knowledge files, private resumes, personal job-search records, credentials, private source repositories, raw evaluation logs, and source-snapshot archives.
 
-The previously published v1.0 instruction snapshot has been removed from the current files. Earlier Git history may still contain it. This update does not rewrite history or claim to revoke previously public access to that historical material.
+The current public branches and v1.0 release omit the original instruction text. Earlier copies, caches and historical pull request records may still exist. The public plugin includes a user-inspectable skill. The full development library stays private.
 
 ## Human control and public distribution
 
 A draft does not authorize sending a message, submitting an application, changing a public profile, contacting references, or accepting an offer. Users retain control over those actions.
 
 The [Career Coaching Toolkit](RECRUITER-GUIDE.md) offers eight standalone prompts for anyone who prefers to use a regular ChatGPT conversation.
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

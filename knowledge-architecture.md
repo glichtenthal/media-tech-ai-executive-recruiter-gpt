@@ -1,6 +1,6 @@
 # Knowledge Architecture
 
-This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), version 0.71.0 on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation.
+This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation.
 
 This document describes the high-level design of the custom GPT. It does not include private candidate materials, personal resume files, confidential job-search notes, or proprietary strategy documents.
 
@@ -181,3 +181,7 @@ It should not sound like:
 This repository intentionally documents the public architecture rather than publishing private knowledge files.
 
 Users should avoid sharing sensitive personal or employer information unless they are comfortable using it in ChatGPT.
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

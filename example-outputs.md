@@ -45,3 +45,7 @@ This demonstrates use of the correction and the supplied figures. It does not va
 > My AI experience is limited to personal chat use; I haven't run an enterprise deployment.
 
 The answer then proposes evaluating representative tasks and difficult cases against a baseline, including quality, reliability, latency, cost per successful task, privacy, integration, success criteria, human review, and rollback. A proposed approach is kept separate from claimed past experience.
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

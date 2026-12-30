@@ -201,3 +201,7 @@ Help me build a focused target-company list for [role type] across [media / tech
 ```text
 Review my current job-search strategy. Tell me where it is too broad, where my positioning is unclear, and what I should test next.
 ```
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

@@ -13,3 +13,15 @@ resumes/
 work/
 *.zip
 *.tar.gz
+
+# Keep recovery archives and distribution builds out of the documentation repo.
+*.bundle
+*.patch
+*.diff
+*.tar
+*.7z
+SKILL.md
+plugin.json
+release/*/instructions.md
+/0.*/
+/private-full/

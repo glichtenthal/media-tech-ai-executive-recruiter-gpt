@@ -1,6 +1,6 @@
 # Design Principles
 
-This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), version 0.71.0 on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation.
+This page covers the original GPT and [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d) on ChatGPT. See [product history and availability](README.md#product-history-and-availability). This document does not distribute its implementation.
 
 This assistant is designed to productize recruiter-style judgment, not generic career advice.
 
@@ -98,3 +98,7 @@ When it flags a weak summary, vague bullet, poor outreach note, or risky negotia
 The assistant supports the job search. It does not own it.
 
 Users should remain responsible for final decisions about role fit, compensation, negotiation posture, personal risk, and what information to share.
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

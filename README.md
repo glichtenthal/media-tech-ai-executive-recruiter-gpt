@@ -15,6 +15,10 @@ Bring the perspective of an executive coach and seasoned recruiter to every stag
 | **[Use Cases](use-cases.md)** | Explore ten situations, from planning a career move to negotiating an offer. |
 | **[Example Outputs](example-outputs.md)** | Read fictional examples from earlier tests of résumé edits, offer comparisons and interview answers. |
 
+Feel free to adapt these prompts for your own job search or share a link with a friend. [See the reuse guide](INTELLECTUAL-PROPERTY.md).
+
+<a id="fictional-examples"></a>
+
 ## Try it with one line from your résumé
 
 > My résumé says “Helped launch a new ad format.” What might I be taking for granted? Ask me one question at a time.
@@ -66,6 +70,7 @@ Suppose you trained six sellers and want your first management role.
 
 ## Verified testing results
 
+Version 0.74.9 carries forward the coaching skill tested in 0.74.8. The results below describe those earlier tests.
 In Codex, **0.74.8 and 0.74.7** each answered 398 fictional scenarios, including 84 multi-turn conversations. The same model generated the answers and graded them twice with version labels hidden. Both versions scored “usable” or better on both passes in **396 of 398 scenarios**. The results do not establish that either version is better.
 
 In a separate ChatGPT check, the tester explicitly selected the skill for 10 fictional conversations. All six focused offer comparisons distinguished the pay components correctly. These checks did not measure automatic activation or hiring outcomes.
@@ -79,16 +84,20 @@ In a separate ChatGPT check, the tester explicitly selected the skill for 10 fic
 - Career Coach is an independent project by Greg Lichtenthal. It provides coaching and has no access to insider hiring criteria. It cannot place candidates or guarantee interviews, pay or offers. Seek qualified advice for legal, tax, immigration or financial decisions.
 - You decide what to send, submit, publish or accept. Review every draft first.
 
-Current public files exclude private career materials and the proprietary playbook. Earlier Git history may contain an instruction snapshot published with the original GPT.
+The public documentation excludes private career materials and the full proprietary playbook. Users can inspect the skill distributed through ChatGPT.
 
 [Feedback & Help](SUPPORT.md) · [Privacy Policy](PRIVACY.md) · [Terms of Use](TERMS.md) · [Data and repository boundaries](limitations-and-privacy.md)
 
 ## Product history and availability
 
-**[Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)** is available on ChatGPT as **0.74.8**. This release focuses on one-question-at-a-time coaching, individual contributions and clearer comparisons of guaranteed and projected pay.
+**[Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)** is available on ChatGPT as **0.74.9**. This update links the listing to the public project and its eight-prompt Toolkit. Coaching behavior is unchanged from 0.74.8.
 
 The original public custom GPT launched as **Media, Tech & AI Executive Recruiter**. Its [July 2026 release record](release/v1.0/README.md) and [screenshots](assets/screenshots/README.md) document that earlier product. Access to the [original GPT](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter) today is unverified. Former users can install the plugin separately or use the [free Toolkit](RECRUITER-GUIDE.md).
 
 The GPT, ChatGPT plugin and separate API implementation each have their own version history.
 
 **[Release notes](changelog.md)** · [Profile summary](PROFILE_README_SNIPPET.md) · [Earlier fictional examples](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/e5e12ebbc7428b97c46ba8fe9a31a7f019e9df6d/README.md#fictional-examples)
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

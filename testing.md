@@ -1,5 +1,9 @@
 # Verified Testing Summary
 
+## 0.74.9 release verification
+
+The published ChatGPT ZIP, saved draft and submitted upload matched file by file. Compared with 0.74.8, only the version, listing description and release notes changed in the two manifests. The skill, agent configuration and icon were identical. This check covers the distribution files. No behavioral benchmark was rerun for this listing update.
+
 ## Recent Career Coach comparisons
 
 ### Career Coach 0.74.8 compared with 0.74.7
@@ -90,3 +94,7 @@ The repository also retains a [July 2026 validation record](release/v1.0/release
 ## Archived results
 
 [View the earlier README with all original testing tables and notes](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/e5e12ebbc7428b97c46ba8fe9a31a7f019e9df6d/README.md#verified-testing-results).
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)

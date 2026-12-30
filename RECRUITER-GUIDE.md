@@ -141,3 +141,7 @@ question to ask my manager in our first meeting.
 ```
 
 [Project and availability](README.md) · [Feedback & Help](SUPPORT.md) · [Privacy](PRIVACY.md)
+
+---
+
+© 2026 Gregory Lichtenthal · [Personal-use license](LICENSE.md) · [Permissions and reuse](INTELLECTUAL-PROPERTY.md)
