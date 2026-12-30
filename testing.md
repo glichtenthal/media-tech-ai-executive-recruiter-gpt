@@ -1,5 +1,19 @@
 # Verified Testing Summary
 
+## Recent Career Coach comparisons
+
+### Career Coach 0.74.8 compared with 0.74.7
+
+In Codex, both versions answered the same 398 fictional scenarios, including 84 multi-turn conversations. The same model generated and graded the answers. It graded each pair twice with version labels hidden and the order reversed. Both versions scored “usable” or better on both passes in 396 of 398 scenarios. The results do not establish that either version is better.
+
+In a separate private ChatGPT check, the tester explicitly selected the skill for 10 fictional conversations. All six focused offer comparisons distinguished the pay components correctly. These checks did not measure automatic activation or hiring outcomes. The coach can still make assumptions, so check its wording and calculations against your own records.
+
+### Career Coach 0.74.7 compared with 0.74.6
+
+In Codex, both versions answered the same 398 fictional scenarios. The same model generated and rated the answers. It scored each pair twice, with version labels hidden and the order reversed on the second pass. Both rounds gave equal scores in 336 cases, favored 0.74.7 in 24 and favored 0.74.6 in 11. The remaining 27 had mixed results.
+
+Separately, eight private ChatGPT conversations produced 22 replies using the same coaching instructions shipped in 0.74.7. The tester selected the skill explicitly. These checks did not measure automatic activation or hiring outcomes. The coach can still infer details a candidate never gave or exceed a word limit.
+
 ## Media, Tech & AI Career Coach 0.71.0
 
 The full and streamlined editions each completed 165 fictional scenarios in Codex, including 23 multi-turn conversations. Each produced 203 responses. These are completion counts. The checks below measure specific aspects of the responses.
@@ -72,3 +86,7 @@ The metrics were checked against retained evaluation results before publication.
 ## Historical custom-GPT validation
 
 The repository also retains a [July 2026 validation record](release/v1.0/release-validation.md). It is historical documentation for the original custom GPT, not part of the 40-run comparison. Its historical scores were not independently rerun or re-scored for this update.
+
+## Archived results
+
+[View the earlier README with all original testing tables and notes](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/e5e12ebbc7428b97c46ba8fe9a31a7f019e9df6d/README.md#verified-testing-results).
