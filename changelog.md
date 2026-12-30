@@ -2,6 +2,22 @@
 
 Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT plugin, and this public documentation. They do not imply synchronized implementations.
 
+## What changed in 0.74.8
+
+Released December 29, 2026. You can start with a rough resume bullet or a question about a role. The coach is designed to ask one question at a time and work from the experience you share in that conversation.
+
+For example, if you say “I helped launch a new product,” the coach might ask which decision you made. That detail can help you describe your contribution, explain it in an interview and identify what a reference could confirm.
+
+When comparing offers, the coach checks whether a pay difference comes from base salary, guaranteed bonuses or projected earnings. A one-time bonus can change which offer pays more in year one, even when the other role has a higher base salary.
+
+## What changed in 0.74.7
+
+Released December 26, 2026. This update helps you describe the work you personally did and decide whether your experience matches a job’s requirements.
+
+For example, suppose you trained six sellers who reported to someone else. The coach can help you describe that leadership on your resume and check whether a role welcomes first-time managers or requires previous experience managing direct reports. It also pays closer attention to your stated career goals and requested answer length.
+
+[Read the testing results for both releases](testing.md#recent-career-coach-comparisons).
+
 ## Media, Tech & AI Career Coach — December 16, 2026
 
 - Updated the project name, guide and feedback pages. The original public GPT was called Media, Tech & AI Executive Recruiter.
