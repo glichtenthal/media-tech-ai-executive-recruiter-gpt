@@ -14,7 +14,7 @@ Career Coach is free to use for your own job search. The simplest way to help so
 
 Gregory Lichtenthal reserves his rights in original human-authored text, examples, editing, and creative selection and arrangement of material. The project uses AI assistance. This notice makes no claim over general coaching methods, facts, third-party work, or material that copyright law leaves unprotected. Your own experience and writing remain yours.
 
-The public documentation explains the approach and summarizes selected tests. The complete development library, research notes and evaluation records are kept separately. The distributed ChatGPT skill can be inspected by users. This page grants no access to private files.
+The public documentation explains the approach and summarizes selected tests. The complete development library, research notes and evaluation records are kept separately. The distributed ChatGPT skill can be inspected by users. The approved Claude release source is also [publicly readable](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) under its included proprietary personal-use license; visibility does not grant additional reuse rights. This page grants no access to private files.
 
 The [personal-use license](LICENSE.md) sets out the permission for these public resources. GitHub’s terms, applicable exceptions and rights granted by others remain in effect. This policy does not change the [terms for using the plugin](TERMS.md).
 
