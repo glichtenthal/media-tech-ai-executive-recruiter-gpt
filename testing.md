@@ -12,7 +12,9 @@ A January 1, 2027 private Claude verification report recorded an installed skill
 
 Independent post-response execution tracing was not available, so actual skill execution is not independently established by the UI evidence. These tests do not measure automatic activation, statistical reliability, output parity between hosts or hiring outcomes. They are separate from the earlier 398-case Codex benchmark below.
 
-The archived distribution ZIP and the [approved Claude release repository](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) were checked at the file level. Only README.md changed from the private Claude 0.74.9 package; the skill, manifest, icon and license are byte-identical. The ZIP passed integrity and structure checks, and the public source passed the five-file allowlist and coaching parity checks. Neither has been separately runtime tested. See the [Claude installation guide](claude-installation.md#package-verification) for checksums. Directory validation, review and publication remain pending.
+The archived ZIP passed integrity and structure checks. Only its README changed from the privately tested package. The [Claude directory submission](https://github.com/glichtenthal/media-tech-ai-career-coach-claude/tree/342fbe97995d4ebb0b6520c191cd95918a2eabe0) updated the README and manifest metadata, including the display name and links. The skill, icon and license stayed byte-identical. The public repository passed the five-file check. See the [Claude installation guide](claude-installation.md#package-verification) for checksums.
+
+The submission passed all seven required directory checks. Claude also flagged four nonblocking URL warnings. The publisher reported directory approval. The eight functional checks used the private package. A separate installation from the public directory has yet to be verified.
 
 ## Recent Career Coach comparisons
 
