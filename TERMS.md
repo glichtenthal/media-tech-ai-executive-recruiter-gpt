@@ -5,7 +5,7 @@
 
 ## Access and cost
 
-Media, Tech & AI Career Coach is a free, independent career preparation tool. These terms apply to your use of the plugin. You may use it for your own career research, preparation, and decision-making, subject to these terms and the rules of the OpenAI product you use. The publisher charges no fee and offers no subscription or automatic renewal. OpenAI account, plan, and regional access requirements apply separately. See [OpenAI's Terms of Use](https://openai.com/policies/terms-of-use/).
+Media, Tech & AI Career Coach is a free, independent career preparation tool. These terms describe the ChatGPT plugin. For the Claude edition, see the license included in the authorized package and the applicable host terms in [Anthropic's legal center](https://www.anthropic.com/legal). You may use it for your own career research, preparation, and decision-making, subject to these terms and the rules of the OpenAI product you use. The publisher charges no fee and offers no subscription or automatic renewal. OpenAI account, plan, and regional access requirements apply separately. See [OpenAI's Terms of Use](https://openai.com/policies/terms-of-use/).
 
 ## What the plugin does
 
