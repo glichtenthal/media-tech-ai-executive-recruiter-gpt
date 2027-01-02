@@ -4,9 +4,9 @@ See the [project README](README.md) for the complete product history, current av
 
 ## Product and access boundaries
 
-Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately.
+Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately. The [Claude edition](claude-installation.md) has been prepared and privately checked; its public distribution is pending.
 
-This independent project is not an official OpenAI product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
+This independent project is not an official OpenAI or Anthropic product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
 
 ## Accuracy and outcomes
 
@@ -18,7 +18,7 @@ The controlled GPT-6.1 Sol comparison tested instruction packages through Codex.
 
 Use only material you are authorized to disclose. Redact unnecessary identifiers, contact details, account information, and confidential employer context. Do not upload private third-party compensation records, sensitive interview notes, personal identifiers, or material restricted by confidentiality obligations. Public demonstrations should use fictional or properly aggregated facts.
 
-Host products, account settings, and connected services determine data handling and access. Review their current privacy guidance before sharing sensitive material. For ChatGPT, consult the [GPTs Data Privacy FAQ](https://help.openai.com/en/articles/8554402-gpts-data-privacy-faqs); this document does not promise that all host products have identical privacy behavior.
+Host products, account settings, and connected services determine data handling and access. Review their current privacy guidance before sharing sensitive material. For ChatGPT, consult the [GPTs Data Privacy FAQ](https://help.openai.com/en/articles/8554402-gpts-data-privacy-faqs); for Claude, consult [Anthropic's legal center](https://www.anthropic.com/legal). This document does not promise that all host products have identical privacy behavior.
 
 ## Public repository boundary
 
