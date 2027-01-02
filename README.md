@@ -6,6 +6,8 @@ Bring the perspective of an executive coach and seasoned recruiter to every stag
 
 **[Open Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)** · Free to use. Sign in to install it, or select **Try in chat** if you already have it.
 
+**Claude edition:** 0.74.9 has been prepared and privately checked. Public distribution has not started. See the [Claude installation guide](claude-installation.md) for the authorized ZIP workflow and verification details.
+
 ## Start here
 
 | Resource | What you can do |
@@ -75,16 +77,18 @@ In Codex, **0.74.8 and 0.74.7** each answered 398 fictional scenarios, including
 
 In a separate ChatGPT check, the tester explicitly selected the skill for 10 fictional conversations. All six focused offer comparisons distinguished the pay components correctly. These checks did not measure automatic activation or hiring outcomes.
 
+The Claude port has identical coaching instructions. In a private Claude check reported on January 1, 2027, all eight functional outputs passed with explicit skill selection; independent execution tracing was unavailable. The final distribution ZIP differs from the tested package only in its README. These checks do not establish cross-model output equivalence.
+
 **[Testing methods, results and limitations](testing.md)** · [Historical per-run metrics](testing/gpt61-comparison-results.csv) · [Original GPT validation](release/v1.0/release-validation.md)
 
 ## Limitations and privacy
 
-- Share only information you have permission to use. Remove names, contact details and confidential information from examples. Check your ChatGPT data settings before sharing sensitive material.
-- Verify facts, calculations, job openings and company claims. Research depends on the tools available in your chat. ChatGPT controls model choice, browsing, memory and integrations.
+- Share only information you have permission to use. Remove names, contact details and confidential information from examples. Check your host product's privacy and memory settings before sharing sensitive material.
+- Verify facts, calculations, job openings and company claims. Research depends on the tools available in your chat. The host product controls model choice, browsing, memory and integrations.
 - Career Coach is an independent project by Greg Lichtenthal. It provides coaching and has no access to insider hiring criteria. It cannot place candidates or guarantee interviews, pay or offers. Seek qualified advice for legal, tax, immigration or financial decisions.
 - You decide what to send, submit, publish or accept. Review every draft first.
 
-The public documentation excludes private career materials and the full proprietary playbook. Users can inspect the skill distributed through ChatGPT.
+The public documentation excludes private career materials and the full proprietary playbook. Users can inspect the skill supplied through their authorized plugin package.
 
 [Feedback & Help](SUPPORT.md) · [Privacy Policy](PRIVACY.md) · [Terms of Use](TERMS.md) · [Data and repository boundaries](limitations-and-privacy.md)
 
@@ -94,7 +98,7 @@ The public documentation excludes private career materials and the full propriet
 
 The original public custom GPT launched as **Media, Tech & AI Executive Recruiter**. Its [July 2026 release record](release/v1.0/README.md) and [screenshots](assets/screenshots/README.md) document that earlier product. Access to the [original GPT](https://chatgpt.com/g/g-69c612c858188191a9d6d98fddd5b5b6-media-tech-ai-executive-recruiter) today is unverified. Former users can install the plugin separately or use the [free Toolkit](RECRUITER-GUIDE.md).
 
-The GPT, ChatGPT plugin and separate API implementation each have their own version history.
+The [Claude edition](claude-installation.md) carries the same 0.74.9 coaching skill in a Claude-specific package. Its public distribution is pending. The GPT, ChatGPT plugin, Claude package and separate API implementation each have their own version history.
 
 **[Release notes](changelog.md)** · [Profile summary](PROFILE_README_SNIPPET.md) · [Earlier fictional examples](https://github.com/glichtenthal/media-tech-ai-executive-recruiter-gpt/blob/e5e12ebbc7428b97c46ba8fe9a31a7f019e9df6d/README.md#fictional-examples)
 
