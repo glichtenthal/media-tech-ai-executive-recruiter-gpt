@@ -4,6 +4,16 @@
 
 The published ChatGPT ZIP, saved draft and submitted upload matched file by file. Compared with 0.74.8, only the version, listing description and release notes changed in the two manifests. The skill, agent configuration and icon were identical. This check covers the distribution files. No behavioral benchmark was rerun for this listing update.
 
+## Claude 0.74.9 port and private runtime checks
+
+The Claude package was ported from ChatGPT 0.74.9 using the existing Claude-specific packaging and license. The complete SKILL.md is byte-identical across both 0.74.9 packages (SHA-256: `a033112581057fad6c446df7a6a49f726a8306d44839d6138acb70a5ca6e5bbd`).
+
+A January 1, 2027 private Claude verification report recorded an installed skill matching the approved source, explicit selection of the 0.74.9 skill and **8/8 functional outputs passing**. The fictional checks covered career strategy, résumé accuracy, role fit, interview interaction, offer arithmetic, privacy, unsupported claims and dated job information. The reported results are a bounded smoke test; the individual responses were not independently re-scored for this documentation.
+
+Independent post-response execution tracing was not available, so actual skill execution is not independently established by the UI evidence. These tests do not measure automatic activation, statistical reliability, output parity between hosts or hiring outcomes. They are separate from the earlier 398-case Codex benchmark below.
+
+The final distribution ZIP was checked at the file level. Only README.md changed from the private Claude 0.74.9 package; the skill, manifest, icon and license are byte-identical. The ZIP passed integrity and structure checks and has not been separately installed or runtime tested. See the [Claude installation guide](claude-installation.md#package-verification) for checksums. Public distribution is pending.
+
 ## Recent Career Coach comparisons
 
 ### Career Coach 0.74.8 compared with 0.74.7
