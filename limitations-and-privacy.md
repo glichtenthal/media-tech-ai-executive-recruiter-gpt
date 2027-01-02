@@ -4,7 +4,7 @@ See the [project README](README.md) for the complete product history, current av
 
 ## Product and access boundaries
 
-Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately. The [Claude edition](claude-installation.md) has been prepared and privately checked; its approved source is public, but installation through the Claude directory is pending.
+Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately. The [Claude edition](claude-installation.md) uses the same 0.74.9 coaching instructions. See the installation guide for current directory availability.
 
 This independent project is not an official OpenAI or Anthropic product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
 
