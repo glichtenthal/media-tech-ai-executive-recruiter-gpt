@@ -4,7 +4,7 @@ See the [project README](README.md) for the complete product history, current av
 
 ## Product and access boundaries
 
-Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately. The [Claude edition](claude-installation.md) has been prepared and privately checked; its public distribution is pending.
+Media, Tech & AI Executive Recruiter began as a public custom GPT. Its successor, [Media, Tech & AI Career Coach](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d), is available on ChatGPT. Former GPT users need to install the plugin separately. The [Claude edition](claude-installation.md) has been prepared and privately checked; its approved source is public, but installation through the Claude directory is pending.
 
 This independent project is not an official OpenAI or Anthropic product, recruiter service, source of insider hiring criteria, or replacement for a human recruiter. It supports decisions rather than making them for a candidate.
 
@@ -22,9 +22,9 @@ Host products, account settings, and connected services determine data handling 
 
 ## Public repository boundary
 
-Current public files include sanitized architecture, design principles, example prompts, fictional outputs, and reviewed metrics. They exclude proprietary instruction text, packaged knowledge files, private resumes, personal job-search records, credentials, private source repositories, raw evaluation logs, and source-snapshot archives.
+This documentation repository includes sanitized architecture, design principles, example prompts, fictional outputs, and reviewed metrics. It excludes proprietary instruction text, packaged knowledge files, private resumes, personal job-search records, credentials, private source repositories, raw evaluation logs, and source-snapshot archives. The separate [Claude release repository](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) contains only approved release files, including the 0.74.9 coaching instructions and proprietary license. Development candidates, original package archives and raw evidence stay private.
 
-The current public branches and v1.0 release omit the original instruction text. Earlier copies, caches and historical pull request records may still exist. The public plugin includes a user-inspectable skill. The full development library stays private.
+The current public branches of this documentation repository and its v1.0 release omit the original instruction text. Earlier copies, caches and historical pull request records may still exist. The public plugin includes a user-inspectable skill. The full development library stays private.
 
 ## Human control and public distribution
 
