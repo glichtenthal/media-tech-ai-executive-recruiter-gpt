@@ -14,7 +14,7 @@ Independent post-response execution tracing was not available, so actual skill e
 
 The archived ZIP passed integrity and structure checks. Only its README changed from the privately tested package. The [Claude directory submission](https://github.com/glichtenthal/media-tech-ai-career-coach-claude/tree/342fbe97995d4ebb0b6520c191cd95918a2eabe0) updated the README and manifest metadata, including the display name and links. The skill, icon and license stayed byte-identical. The public repository passed the five-file check. See the [Claude installation guide](claude-installation.md#package-verification) for checksums.
 
-The submission passed all seven required directory checks. Claude also flagged four nonblocking URL warnings. The publisher reported directory approval. The eight functional checks used the private package. A separate installation from the public directory has yet to be verified.
+The submission passed all seven required directory checks. Claude also flagged four nonblocking URL warnings. The publisher confirmed publication. The [directory link](https://claude.ai/customize/plugins/id/591d98d3-590c-426b-bc83-e635aa662d50%40anthropic-plugin-directory?via=directory) opened Claude sign-in and retained the correct plugin ID in the return URL. The eight functional checks used the private package. Installation from another Claude account remains unverified.
 
 ## Recent Career Coach comparisons
 
