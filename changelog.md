@@ -1,14 +1,14 @@
 # Changelog
 
-Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT plugin, and this public documentation. They do not imply synchronized implementations.
+Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT and Claude plugins, and this public documentation. They do not imply synchronized implementations.
 
-## Claude edition 0.74.9 (January 1–2, 2027 preparation)
+## Claude edition 0.74.9 (January 1–2, 2027)
 
-- Set up a dedicated [public release source](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) containing only approved 0.74.9 files, and a separate private development and evidence repository. The public source preserves the coaching, manifest, license and icon byte for byte; only the README was adapted for directory-based installation. Claude directory submission and publication remain pending.
-
+- Set up a dedicated [public release source](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) containing only approved 0.74.9 files, and a separate private development and evidence repository.
+- Updated the Claude README and manifest for directory installation. The [submitted revision](https://github.com/glichtenthal/media-tech-ai-career-coach-claude/commit/342fbe97995d4ebb0b6520c191cd95918a2eabe0) preserves the skill, icon and license. All seven required checks passed and the publisher received directory approval.
 - Ported the complete ChatGPT 0.74.9 coaching skill into the Claude package without changing its instructions.
 - Private Claude validation reported eight passing functional outputs, explicit skill selection and a matching installed skill. Independent execution tracing was unavailable.
-- Prepared and archived the personal-use distribution ZIP with README-only changes from the privately tested package. Verified ZIP contents and coaching parity. The directory listing is not yet published.
+- Prepared and archived the personal-use distribution ZIP with README-only changes from the privately tested package. Verified ZIP contents and coaching parity.
 - Added [installation instructions](claude-installation.md) and [testing scope](testing.md#claude-0749-port-and-private-runtime-checks). The live ChatGPT release remains unchanged.
 
 ## What changed in 0.74.9
