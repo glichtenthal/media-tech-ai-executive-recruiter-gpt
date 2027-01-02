@@ -2,7 +2,9 @@
 
 *Your career strategy partner*
 
-Bring the perspective of an executive coach and seasoned recruiter to every stage of your career. Explore your next move, describe the impact of your work and decide whether a role meets your needs.
+Bring the perspective of an executive coach and seasoned recruiter to every stage of your career.
+
+Evaluate opportunities from both sides. Understand how hiring teams may assess you while determining whether the role, company, leadership and culture align with what you want next.
 
 **[Open Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)** · Free to use. Sign in to install it, or select **Try in chat** if you already have it.
 
@@ -50,6 +52,8 @@ Have a question you’d like to see here? [Suggest a prompt or share feedback](S
 
 Career Coach supports individual contributors, managers, directors and executives in media, tech and AI. Explore roles in sales, partnerships, marketing, product, design, engineering or finance, including moves between fields.
 
+Receive candid, constructive feedback grounded in your actual experience, including where your qualifications may fall short and how to address those gaps.
+
 ## Capabilities
 
 - **[Decide whether to apply](RECRUITER-GUIDE.md#assess-role-fit)** · Compare your experience with the job requirements and identify questions for the recruiter.
@@ -73,11 +77,12 @@ Suppose you trained six sellers and want your first management role.
 ## Verified testing results
 
 Version 0.74.9 carries forward the coaching skill tested in 0.74.8. The results below describe those earlier tests.
+
 In Codex, **0.74.8 and 0.74.7** each answered 398 fictional scenarios, including 84 multi-turn conversations. The same model generated the answers and graded them twice with version labels hidden. Both versions scored “usable” or better on both passes in **396 of 398 scenarios**. The results do not establish that either version is better.
 
 In a separate ChatGPT check, the tester explicitly selected the skill for 10 fictional conversations. All six focused offer comparisons distinguished the pay components correctly. These checks did not measure automatic activation or hiring outcomes.
 
-The Claude port has identical coaching instructions. In a private Claude check reported on January 1, 2027, all eight functional outputs passed with explicit skill selection; independent execution tracing was unavailable. The Claude directory submission updated the README and manifest metadata. The coaching file, icon and license stayed unchanged. These checks do not establish cross-model output equivalence.
+The Claude port has identical coaching instructions. In a private Claude check reported on January 1, 2027, all eight functional outputs passed with explicit skill selection. Independent execution tracing was unavailable. The Claude directory submission updated the README and manifest metadata. The coaching file, icon and license stayed unchanged. These checks do not establish cross-model output equivalence.
 
 **[Testing methods, results and limitations](testing.md)** · [Historical per-run metrics](testing/gpt61-comparison-results.csv) · [Original GPT validation](release/v1.0/release-validation.md)
 
