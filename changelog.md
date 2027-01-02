@@ -2,6 +2,13 @@
 
 Version labels belong to distinct tracks: historical custom GPT releases, the ChatGPT plugin, and this public documentation. They do not imply synchronized implementations.
 
+## Claude edition 0.74.9 (January 1, 2027 preparation)
+
+- Ported the complete ChatGPT 0.74.9 coaching skill into the Claude package without changing its instructions.
+- Private Claude validation reported eight passing functional outputs, explicit skill selection and a matching installed skill. Independent execution tracing was unavailable.
+- Prepared the personal-use distribution ZIP with README-only changes from the privately tested package. Verified ZIP contents and coaching parity. Public distribution has not started.
+- Added [installation instructions](claude-installation.md) and [testing scope](testing.md#claude-0749-port-and-private-runtime-checks). The live ChatGPT release remains unchanged.
+
 ## What changed in 0.74.9
 
 Published December 29, 2026. The About section now links to the [public project](README.md) and describes the [eight-prompt Toolkit](RECRUITER-GUIDE.md). The three conversation starters, coaching skill, agent configuration and icon are unchanged from 0.74.8.
