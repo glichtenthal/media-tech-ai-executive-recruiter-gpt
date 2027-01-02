@@ -2,15 +2,13 @@
 
 ## Availability
 
-Media, Tech & AI Career Coach **0.74.9** has received Claude directory approval. The [release source](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) is public on GitHub. Public installation through the directory has yet to be verified.
+[Open Media, Tech & AI Career Coach in Claude](https://claude.ai/customize/plugins/id/591d98d3-590c-426b-bc83-e635aa662d50%40anthropic-plugin-directory?via=directory). Version **0.74.9** is published in the Claude directory. The [release source](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) is public on GitHub.
 
 The Claude release is free for personal career use under the license included in the package. Claude account access, model usage and any host fees are separate.
 
 ## Install or update
 
-When the listing is visible in your Claude account, follow these steps.
-
-1. Open the plugin's directory listing in Claude and install or add the plugin using the available controls. A ZIP is not needed for directory installation.
+1. Open the [Claude directory listing](https://claude.ai/customize/plugins/id/591d98d3-590c-426b-bc83-e635aa662d50%40anthropic-plugin-directory?via=directory) and sign in if prompted. Choose **Add** or **Install** if available. No ZIP is required.
 2. Confirm the plugin is named `media-tech-ai-career-coach` and is enabled. Avoid running older versions concurrently.
 3. Open a new chat, choose **Try in chat** where available or explicitly select the `career-coach` skill. Start with a fictional or redacted example.
 4. If the listing or installation controls are unavailable, check the [Claude Help Center](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) and workspace restrictions. The public [Toolkit](RECRUITER-GUIDE.md) is also available without the plugin.
