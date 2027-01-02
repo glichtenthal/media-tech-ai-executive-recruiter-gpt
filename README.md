@@ -6,7 +6,7 @@ Bring the perspective of an executive coach and seasoned recruiter to every stag
 
 **[Open Career Coach in ChatGPT](https://chatgpt.com/plugins/plugins_6b052aad7ab481919a10064717a1505d)** · Free to use. Sign in to install it, or select **Try in chat** if you already have it.
 
-**Claude 0.74.9** has received directory approval. See the [Claude installation guide](claude-installation.md) for availability and the [approved release source](https://github.com/glichtenthal/media-tech-ai-career-coach-claude) for the package files.
+**[Open Career Coach in Claude](https://claude.ai/customize/plugins/id/591d98d3-590c-426b-bc83-e635aa662d50%40anthropic-plugin-directory?via=directory)** · Free for personal use. Sign in to add the plugin. See the [Claude installation guide](claude-installation.md) for help.
 
 ## Start here
 
